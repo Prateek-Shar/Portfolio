@@ -118,7 +118,7 @@ const MainPage = () => {
             </div> 
 
 
-            <div className="w-full">
+            <div className="w-full min-h-screen">
                 <Banner />
             </div>
 

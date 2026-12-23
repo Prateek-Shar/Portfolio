@@ -10,69 +10,53 @@ import arr_down from "/Images/arr_down.png";
 const Banner = () => {
 
 
-    const move_down_icon = useRef<HTMLDivElement>(null);
+    const move_down_icon = useRef<HTMLImageElement>(null);
 
 
     return (
 
-        <div className="w-full relative bg-[#e0e4eb] overflow-hidden">
+        <div className="flex flex-col relative min-h-screen bg-[#e0e4eb] overflow-hidden">
 
-            <div className="absolute w-[5%] xl:left-7 left-15 top-15 flex justify-center items-center ml:hidden mm:hidden xl:flex 2xl:flex 2xl:w-[4%]">
-                <img src={star} className="object-contain w-[60%]"/>
-            </div>
-
-            <div className="absolute xl:w-[3%] 2xl:w-[50px] w-[3%] bottom-30 xl:left-10 xl:bottom-15 left-20 flex justify-center items-center ml:hidden mm:hidden xl:flex">
-                <img src={startup} className="p-2 "/> 
-            </div>
+            <img src={star} className="absolute top-15 left-10 w-8 xl:flex mm:hidden"/>
             
-            <div className="2xl:max-ll:ml-2 2xl:w-[42%] xl:w-[44.5%] flex flex-row-reverse xl:justify-normal xl:mt-35 ml:w-[80%] ml:mt-20 mm:mt-15">
-                <div className="xl:w-[36%] flex items-center justify-center ml:w-[80%] ml:mr-5 mm:w-[90%] xl:mr-8">
-                    <div className="w-[10%] p-1 mm:p-2 xl:p-1">
-                        <img src={herbal} />
-                    </div>
-
-                    <div className="w-[90%] p-1">
-                        <p className="font-Poet text-[#737396] text-[15px] mm:text-[12px]">~ Currently Thinking Ideas ~</p>
-                    </div>
+            <img src={startup} className="w-8 absolute bottom-30 left-10 xl:flex mm:hidden"/> 
+            
+            <div className="xl:w-[35%] flex flex-row-reverse xl:justify-normal xl:mt-35 mm:w-[64%] ml:mt-20 mm:mt-15">
+                <div className="flex items-center">
+                    <img src={herbal} className="w-6"/>
+                    <p className="font-Poet text-[#737396] text-[15px] mm:text-[12px] pl-1">~ Currently Thinking Ideas ~</p>
                 </div>
             </div>
 
-            <div className="2xl:max-ll:w-[30%] 2xl:max-ll:ml-110 2xl:w-[40%] xl:flex xl:items-center xl:flex-row-reverse xl:ml-85 2xl:ml-81 mt-10 ml:w-[90%] ml:ml-0 ml:flex ml:flex-row-reverse mm:flex mm:justify-center ">
-                <div className="ll:w-full 2xl:w-[90%]  xl:w-full ml:w-[72%] mm:w-[80%] flex ml:flex ml:justify-center ml:items-center xl:mr-6 2xl:mr-0">
-                    <div className="xl:w-[30%] flex justify-center ml:items-center ml:w-[24%]">
-                        <p className="font-Mogra p-2 ml:p-0.5 mm:p-0.5 mm:text-[25px] xl:text-5xl mm:pl-2 text-[#2c2626] ml:text-[25px]">Hey ,</p>
-                    </div>
+            <div className="xl:w-[51.3%] mm:w-[84%] flex xl:items-center xl:justify-end mt-10 ml:justify-end mm:justify-center">
+                <div className="flex items-center ml:flex ml:justify-center ml:items-center">
+                    <p className="font-Mogra p-2 ml:p-0.5 mm:p-0.5 mm:text-[25px] xl:text-5xl mm:pl-2 text-[#2c2626] ml:text-[25px]">Hey ,</p>
 
-                    <div className="flex justify-center items-center xl:w-[60%] ml:w-[66%] mm:flex mm:justify-normal">
-                        <span className="font-Mogra ml:text-[26px] xl:text-5xl mm:text-[23px] text-[#2c2626] ml:p-1 p-4 xl:p-0 mm:p-0">I'm Prateek !</span>
-                    </div>
+                    <span className="font-Mogra ml:text-[26px] xl:text-5xl mm:text-[23px] text-[#2c2626] ml:p-1 p-4 xl:p-0 mm:p-0">I'm Prateek !</span>
 
-                    <div className="xl:w-[10%] xl:mt-0 xl:mb-5 mm:mt-0 mm:w-[10%]
-                    ml:w-[12%] ml:mt-0 ml:flex ml:items-center ml:justify-center mm:flex mm:justify-center mm:mb-3 mm:ml-2 ml:ml-0 ml:mb-3">
-                        <img src={wave} className="p-2 ml:p-0 mm:p-0 animate-hand ml:object-contain ml:w-[70%] mm:object-contain mm:w-[90%]"/>  
-                    </div>
+                    <img src={wave} className="animate-hand xl:w-10 mm:w-6 xl:mb-5 mm:mb-3 ml-4"/>  
                 </div>
             </div> 
 
-            <div className="2xl:max-ll:w-[33%] 2xl:max-ll:ml-85 xl:w-[40%] xl:ml-65 2xl:ml-60 flex flex-row-reverse ml:w-[55%] mm:w-[80%] mm:flex mm:flex-row mm:justify-center ml:ml-9 xl:mt-4">
-                <div className="2xl:w-[47%] xl:w-[55%] relative xl:mr-10 ml:w-[82%] ml::mr-0 mm:w-[70%]">
-                    <div className="w-[90%] border-2 xl:p-6.5 border-blue-700 my-2 ml:p-4.5 mm:p-5" />
-                    <div className="w-[90%] border p-2 absolute left-1.5 top-3.5 border-blue-400 -rotate-1 ml:top-3.5 xl:flex xl:items-center" >
-                         <p className="font-Poet xl:text-[24px] text-[#2c2626] ml:text-[14px]">Full Stack Developer</p>
-                    </div>
+            <div className="xl:w-[62%] mm:w-[74%] flex justify-end items-center mm:justify-center xl:mt-4">
+                <div className="relative my-2">
+                    <div className="absolute inset-0 -translate-x-1.5 -translate-y-1.5 border-2 border-blue-700" />
+                    <p className="relative border border-blue-400 p-2 font-Poet text-[#2c2626] ml:text-[14px] xl:text-[24px]">
+                        Full Stack Developer
+                    </p>
                 </div>
             </div>
 
-            <div className="2xl:max-ll:ml-41 2xl:w-[57%] 2xl:ml-30 xl:w-[75%] xl:flex xl:flex-row-reverse xl:ml-0 xl:justify-normal mt-10 ml:w-[90%] ml:flex ml:justify-center mm:flex mm:justify-center ml:ml-3">
-                <div className="2xl:w-[70%] xl:w-[65%] ml:w-[80%] mm:w-[78%]">
-                    <p className="font-Mogra xl:text-[20px] p-2 text-[#50504e] ml:text-[16px] xl:pl-1">I sketch ideas, code dreams, and create digital magic✨</p>
-                </div>
+            <div className="xl:w-[57.8%] mm:w-[70%] flex xl:justify-end xl:ml-0 mm:ml-17 mt-10  ml:justify-center mm:justify-center">
+                <p className="font-Mogra xl:text-[20px] text-[#50504e] ml:text-[16px]">I sketch ideas, code dreams, and create digital magic✨</p>
             </div>
 
-            <div className="2xl:max-ll:ml-43 2xl:w-[55%] 2xl:ml-31 2xl:mt-3 xl:w-[74%] xl:flex xl:flex-row-reverse xl:justify-normal ml:w-[90%] ml:flex ml:justify-center mm:flex mm:justify-center ml:ml-3 xl:ml-0 ml:mt-7">
-                <div className="2xl:w-[70%] xl:w-[65%] ml:w-[80%] mm:w-[78%]">
-                    <p className="font-Mogra text-[16px] p-2 text-[#50504e] ml:text-[16px]">Passionate about turning napkin sketches into beautiful, functional web experiences. Let's build something awesome together!</p>
-                </div>
+            <div className="xl:w-[64.6%] mm:w-[70%] flex xl:justify-end ml:flex ml:justify-center mm:justify-center ml:mt-7 xl:ml-0 mm:ml-17">
+            <p className="font-Mogra text-[16px] text-[#50504e]">
+                Passionate about turning napkin sketches into beautiful, functional web experiences.<br />
+                Let's build something awesome together!
+            </p>
+                
             </div>
 
             <div className="2xl:max-ll:flex 2xl:max-ll:ml-3 2xl:w-[35.5%] xl:w-[37%] xl:hidden xl:flex-row-reverse xl:justify-normal mt-22 xl:mt-20 ml:w-[50%] ml:hidden mm:hidden ml:justify-center ml:items-center mm:w-[60%] mm:justify-center mm:mt-15">
@@ -85,23 +69,14 @@ const Banner = () => {
             </div>
 
             
-            <div className="absolute w-[3%] 2xl:w-[50px] top-80 xl:right-10 right-5 mm:hidden ml:hidden xl:flex">
-                <img src={pallete} className="p-2"/>
-            </div>
+            <img src={pallete} className="p-2 absolute w-10 top-80 xl:right-10 mm:hidden xl:flex"/>
 
 
-            <div className="w-full ml:hidden mm:flex mm:mt-23 xl:flex xl:mt-17 2xl:flex 2xl:max-ll:hidden" />
+            <div className="w-full mm:flex mm:mt-23 xl:flex xl:mt-17" />
 
-            <div className="2xl:max-ll:mt-38 2xl:max-ll:ml-10 2xl:w-[40%] xl:w-[41%] xl:mt-2 2xl:mt-32 xl:ml-6 items-center flex-row-reverse xl:justify-normal ml:animate-explore mm:max-ll::animate-bounce ml:flex xl:flex xl:mb-5 ml:w-[65%] ml:justify-center ml:items-center ml:mt-15 ml:mb-5 mm:w-[80%] mm:flex mm:justify-center mm:ml-2 mm:mt-5 mm:mb-2 ml:ml-4">
-                <div className="xl:w-[40%] flex ml:w-[70%] mm:w-[70%]">
-                    <div className="p-2 flex items-center mm:pl-0">
-                        <p className="font-Poet text-[#737373] text-[13px] mm:text-[12px]">Scroll For More Content</p>
-                    </div>
-
-                    <div className="xl:w-[10%] ml:w-[8%] mm:w-[8%] xl:mt-2 2xl:mt-0 flex items-center animate-bounce" ref={move_down_icon}>  
-                        <img src={arr_down} className="p-1 ml:p-0 2xl:p-1 mm:p-0"/>
-                    </div>
-                </div>  
+            <div className="xl:mt-40 xl:w-[33.7%] flex items-center xl:justify-end animate-explore xl:mb-5 ml:justify-center mm:w-[74%] mm:justify-center">
+                <p className="font-Poet text-[#737373] text-[13px] mm:text-[12px]">Scroll For More Content</p> 
+                <img src={arr_down} className="w-5 animate-bounce ml-2" ref={move_down_icon} />
             </div>
 
 

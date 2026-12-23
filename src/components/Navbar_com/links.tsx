@@ -113,7 +113,7 @@ const Links_text:React.FC<Switch> = ( {SwitchToAbout , SwitchToContact , SwitchT
 
         <div className="ml:w-full mm:w-full w-full ml:flex mm:flex lg:hidden button-gradient relative rounded-[10px] mt-1 mb-1 shadow-md" ref={Linkref}>
             
-            <div className="w-[80%] flex justify-center p-3">
+            <div className="w-[80%] flex justify-center p-2">
                 <p className="font-Poppins text-[12px] mm:text-[11px] ml:text-[12px] text-[#0c1931]">Quick Links</p>
             </div>
 
