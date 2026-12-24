@@ -125,13 +125,10 @@ const MainPage = () => {
             <div className="w-full relative bg-white flex flex-col" 
             ref={aboutRef}>
 
-                <div className="w-[3%] h-[4%] absolute 2xl:left-20 xl:left-10 left-20 top-40 opacity-50">
-                    <img src={ballons} className="p-1"/>
-                </div>
 
-                <div className="w-[3%] h-[4%] absolute xl:right-10 right-20 2xl:right-20 xl:top-140 :top-80 opacity-50">
-                    <img src={smile} className="p-1"/>
-                </div>
+                <img src={ballons} className="p-1 absolute 2xl:left-20 xl:left-10 left-20 top-40 opacity-50 w-12"/>
+
+                <img src={smile} className="p-1 absolute xl:right-10 right-20 2xl:right-20 xl:top-140 :top-80 opacity-50 w-11"/>
 
                 <div className="w-[3%] h-[4%] absolute xl:left-10 2xl:left-20 left-20 bottom-100 opacity-50">
                     <img src={smile} className="p-1"/>
