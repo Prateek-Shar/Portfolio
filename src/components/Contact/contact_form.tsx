@@ -37,101 +37,64 @@ const Contact_form = () => {
 
     return (
         
-        <form className="w-[80%] flex flex-col justify-center xl:mt-10 ml:mt-7 mm:mt-7 mb-11" ref={form} onSubmit={sendEmail}>
+        <form className="flex flex-col justify-center xl:mt-10 mm:mt-7 items-center" ref={form} onSubmit={sendEmail}>
 
-            <div className="w-full flex flex-col justify-between">
-                <div className="w-full flex justify-between">
-                    <div className="w-[45%] flex">
-                        <div className="w-[20%] flex items-center justify-center">
-                            <img src={profile} className="object-center w-[70%] p-1"/> 
-                        </div>
-
-                        <div className="w-[80%] flex items-center">
-                            <p className="font-Poppins pl-2 text-[14px] p-1">First Name</p> 
-                        </div>
+            <div className="flex justify-between">
+                <div className="w-[45%] flex flex-col justify-between">
+                    <div className="w-fit flex items-center ml-1">
+                        <img src={profile} className="w-4"/> 
+                        <p className="font-Poppins pl-2 text-[14px]">First Name</p> 
                     </div>
 
-                    <div className="w-[45%] flex">
-                        <div className="w-[20%] flex items-center justify-center">
-                            <img src={profileTwo} className="object-center w-[60%]" />
-                        </div>
-
-                        <div className="w-[80%] flex items-center">
-                            <p className="font-Poppins pl-2 text-[14px] p-1">Last Name</p>
-                        </div>
-                    </div>
+                    <input type="text" name="FirstName" required placeholder="Your Awesome Name" className="mt-2 border-2 border-[#e5e7eb] w-full rounded-[8px] placeholder:text-[#6b7280] xl:placeholder:text-[12px] bg-white xl:pt-3 xl:pb-3 focus:outline-0 font-Poppins xl:text-[14px] ml:text-[12px] ml:placeholder:text-[10px] ml:py-3 ml:pl-2 mml:placeholder:text-[12px] mm:py-3 mm:pl-1 mm:placeholder:text-[9px] mm:text-[10px]" />
                 </div>
 
-                <div className="w-full flex justify-between">
-                    <div className="w-[45%] border-2 border-[#e5e7eb] rounded-[10px]">
-                        <input type="text" name="FirstName" required placeholder="Your Awesome Name" className="w-full rounded-[8px] placeholder:text-[#6b7280] xl:placeholder:text-[12px] bg-white xl:pt-3 xl:pb-3 focus:outline-0 font-Poppins xl:text-[14px] ml:text-[12px] ml:placeholder:text-[10px] ml:py-3 ml:pl-2 mml:placeholder:text-[12px] mm:py-3 mm:pl-1 mm:placeholder:text-[9px] mm:text-[10px]" />
+                <div className="w-[45%] flex flex-col justify-between">
+                    <div className="w-fit flex items-center ml-1">
+                        <img src={profileTwo} className="w-4" />
+                        <p className="font-Poppins pl-2 text-[14px]">Last Name</p>
                     </div>
 
-                    <div className="w-[45%] border-2 border-[#e5e7eb] rounded-[10px]">
-                        <input type="text" name="LastName" required placeholder="Your Awesome Name" className="w-full rounded-[8px] placeholder:text-[#6b7280] xl:placeholder:font-Poppins xl:placeholder:text-[12px] bg-white xl:pt-3 xl:pb-3 xl:pl-2 focus:outline-0 font-Poppins ml:text-[12px] ml:py-3 xl:text-[14px] ml:placeholder:text-[10px] mm:py-3 mm:pl-1 mm:placeholder:text-[9px] mm:text-[10px]" />
-                    </div>
+                    <input type="text" name="LastName" required placeholder="Your Awesome Name" className="w-full rounded-[8px] placeholder:text-[#6b7280] xl:placeholder:font-Poppins xl:placeholder:text-[12px] bg-white xl:pt-3 xl:pb-3 xl:pl-2 focus:outline-0 font-Poppins ml:text-[12px] ml:py-3 xl:text-[14px] ml:placeholder:text-[10px] mm:py-3 mm:pl-1 mm:placeholder:text-[9px] mm:text-[10px]" />
                 </div>
             </div>
 
 
             <div className="w-full flex flex-col mt-5">
-                <div className="w-full flex">
-                    <div className="xl:w-[8%] ml:w-[10%] mm:w-[10%]">
-                        <img src={email} className="p-2" />
-                    </div>
-
-                    <div className="w-[90%] flex items-center">
-                        <p className="font-Poppins pl-2 text-[16px]">Email</p>
-                    </div>
+                <div className="w-fit flex items-center ml-1 mb-1">
+                    <img src={email} className="w-5 ml-0.5" />
+                    <p className="font-Poppins ml-2 text-[16px]">Email</p>
                 </div>
 
-                <div className="w-full border-2 border-[#e5e7eb] rounded-[10px]">
-                    <input type="email" name="email"  placeholder="Your.email@awesome.com" required className="w-full bg-white p-3 rounded-[8px] focus:outline-0 font-Poppins placeholder:text-[12px] placeholder:-text-[#6b7280] text-[14px] ml:text-[12px] " />
-                </div>
+                <input type="email" name="email"  placeholder="Your.email@awesome.com" required className="w-full border-2 border-[#e5e7eb] bg-white p-3 rounded-[8px] focus:outline-0 font-Poppins placeholder:text-[12px] placeholder:-text-[#6b7280] text-[14px] ml:text-[12px] " />
             </div>
 
             <div className="w-full flex flex-col mt-5">
-                <div className="w-full flex">
-                    <div className="xl:w-[8%] ml:w-[10%] mm:w-[10%]">
-                        <img src={bullseye} className="p-2" />
-                    </div>
-
-                    <div className="w-[90%] flex items-center">
-                        <p className="font-Poppins pl-2 text-[14px]">What's Cooking</p>
-                    </div>
+                <div className="w-fit flex items-center mb-1">
+                    <img src={bullseye} className="w-6 ml-1" />
+                    <p className="font-Poppins pl-2 text-[14px]">What's Cooking</p>
                 </div>
 
-                <div className="w-full border-2 border-[#e5e7eb] rounded-[10px]">
-                    <input type="text" name="idea"  required placeholder="Project Idea / Random Hello !" className="w-full bg-white p-3 rounded-[8px] focus:outline-0 placeholder:text-[12px] placeholder:-text-[#6b7280] font-Poppins ml:text-[12px]" />
-                </div>
+                <input type="text" name="idea"  required placeholder="Project Idea / Random Hello !" className="w-full border-2 border-[#e5e7eb]  bg-white p-3 rounded-[8px] focus:outline-0 placeholder:text-[12px] placeholder:-text-[#6b7280] font-Poppins ml:text-[12px]" />
             </div>
 
 
             <div className="w-full flex flex-col mt-5">
-                <div className="w-full flex">
-                    <div className="xl:w-[8%] ml:w-[10%] mm:w-[10%]">
-                        <img src={thinking} className="p-2" />
-                    </div>
-
-                    <div className="w-[90%] flex items-center">
-                        <p className="font-Poppins pl-2 text-[14px]">Tell Me Everything</p>
-                    </div>
+                <div className="w-fit flex items-center">
+                    <img src={thinking} className="w-6 ml-1" />
+                    <p className="font-Poppins pl-2 text-[14px]">Tell Me Everything</p>
                 </div>
 
                 <textarea 
                     placeholder="Share your amazing idea, tell me about your project, or just say hi! I love hearing from awesome people like you! 🎉" 
                     name="description"
-                    className="w-full xl:h-30 ml:h-40 mm:h-38 rounded-[8px] focus:outline-0 placeholder:text-[12px] bg-white placeholder:text-[#6b7280] border-2 border-[#e5e7eb] font-Poppins text-[14px] ml:text-[12px] ml:pl-2 ml:pt-2 ml:pr-3 mm:p-2"
+                    className="flex xl:h-30 ml:h-40 mm:h-38 mt-2 rounded-[8px] focus:outline-0 placeholder:text-[12px] bg-white placeholder:text-[#6b7280] border-2 border-[#e5e7eb] font-Poppins text-[14px] ml:text-[12px] ml:pl-2 ml:pt-2 ml:pr-3 mm:p-2"
                 />
             </div> 
 
-            <div className="w-full flex justify-center mt-8 ">
-                <div className="w-[50%] rounded-2xl ">
-                    <button type="submit" 
-                    className="w-full hover:cursor-pointer bg-[#e9ecef] rounded-2xl pt-3 pb-3 font-Poet text-[#0c1931] shadow-lg">
-                    Send Details</button>
-                </div>
-            </div>  
+            <button type="submit" 
+            className="w-fit hover:cursor-pointer bg-[#e9ecef] rounded-2xl px-4 py-2 font-Poet text-[#0c1931] shadow-lg my-10">
+            Send Details</button>
 
             
         </form>

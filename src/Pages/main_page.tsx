@@ -28,6 +28,7 @@ import react from "/Images/react.png";
 import unity from "/Images/unity.png";
 import next from "/Images/next.png";
 import Cheat_sheet from "../components/Footer/Cheat_Sheets";
+import telephone from "/Images/telephone.png"
 
 
 const MainPage = () => {
@@ -177,31 +178,28 @@ const MainPage = () => {
 
             </div>
 
-            <div className="w-full flex justify-center relative" ref={contactRef}>
+            <div className="w-full flex justify-center" ref={contactRef}>
 
-                <div className="w-[3%] h-[4%]  absolute left-20 top-20 opacity-50">
-                    <img src={star} className="p-1"/>
-                </div>
+                <img src={star} className="w-10 absolute top-120 right-10 opacity-50"/>
 
-                <div className="w-[3%] h-[4%]  absolute top-120 2xl:right-20 right-10 opacity-50">
-                    <img src={phone} className="p-1"/>
-                </div>
+                <img src={phone} className="w-10 absolute top-10 right-10 opacity-50"/>
 
-                <div className="w-[3%] h-[4%] absolute top-250 2xl:left-20 left-20 opacity-50">
-                    <img src={confetti} className="p-1"/>
-                </div>
+                <img src={confetti} className="w-10 absolute top-250 left-20 opacity-50"/>
 
-                <div className="2xl:max-ll:w-[65%] xl:w-[75%] 2xl:w-[72%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 border-[#e5e7eb] rounded-[12px] mm:w-[90%]">
-                    <div className="w-full">
+                <div className="xl:w-[75%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 border-[#e5e7eb] rounded-[12px] mm:w-[90%] relative">
+
+                    <img src={telephone}  className="w-12 animate-ph absolute left-150 -translate-y-5"/>
+
+                    <div className="w-full mt-8">
                         <Contact_head />
                     </div>
 
-                    <div className="w-full flex">
-                        <div className="2xl:w-[50%] mt-12 xl:flex mm:hidden ml:hidden">
+                    <div className="flex">
+                        <div className="xl:w-1/2 mt-12 xl:flex mm:hidden ml:hidden">
                             <Left_side_contact />
                         </div>
 
-                        <div className="2xl:w-[50%] mt-12 mm:w-full ml:w-full">
+                        <div className="xl:w-1/2 mt-12 mm:w-full">
                             <Right_side_contact />
                         </div>      
                     </div>
