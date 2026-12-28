@@ -123,21 +123,14 @@ const MainPage = () => {
                 <Banner />
             </div>
 
-            <div className="w-full relative bg-white flex flex-col" 
-            ref={aboutRef}>
+            <div className="w-full relative bg-white flex flex-col" ref={aboutRef}>
+                <img src={ballons} className="xl:flex mm:hidden absolute 2xl:left-20 xl:left-10 left-20 top-40 opacity-50 w-10"/>
 
+                <img src={smile} className="xl:flex mm:hidden absolute xl:right-10 right-20 2xl:right-20 xl:top-140 :top-80 opacity-50 w-10"/>
 
-                <img src={ballons} className="p-1 absolute 2xl:left-20 xl:left-10 left-20 top-40 opacity-50 w-12"/>
+                <img src={smile} className="xl:flex mm:hidden w-10 absolute xl:left-10 2xl:left-20 left-20 bottom-100 opacity-50"/>
 
-                <img src={smile} className="p-1 absolute xl:right-10 right-20 2xl:right-20 xl:top-140 :top-80 opacity-50 w-11"/>
-
-                <div className="w-[3%] h-[4%] absolute xl:left-10 2xl:left-20 left-20 bottom-100 opacity-50">
-                    <img src={smile} className="p-1"/>
-                </div>
-
-                <div className="w-[3%] h-[4%] absolute 2xl:right-20 xl:right-10 bottom-40 opacity-50">
-                    <img src={ballons} className="p-1"/>
-                </div>
+                <img src={ballons} className="xl:flex mm:hidden w-10 absolute xl:right-15 bottom-40 opacity-50"/>
 
                 <div className="w-full">
                     <About />
@@ -154,13 +147,9 @@ const MainPage = () => {
 
             <div className="w-full flex-col bg-white relative" ref={projectRef} >
 
-                <div className="2xl:w-[2.5%] w-[3%] h-[4%] absolute left-20 top-40 opacity-50">
-                    <img src={project} className="p-1"/>
-                </div>
+                <img src={project} className="xl:flex mm:hidden w-12 absolute left-20 top-30 opacity-50"/>
 
-                <div className="2xl:w-[2.5%] w-[3%] h-[4%] absolute right-15 bottom-20 opacity-50">
-                    <img src={rocket_bg} className="p-1"/>
-                </div>
+                <img src={rocket_bg} className="xl:flex mm:hidden w-8 absolute right-15 bottom-25 opacity-50"/>
 
                 <div className="w-full flex justify-center mt-20">
                     <Project_head />
@@ -178,17 +167,17 @@ const MainPage = () => {
 
             </div>
 
-            <div className="w-full flex justify-center" ref={contactRef}>
+            <div className="w-full flex justify-center relative" ref={contactRef}>
 
-                <img src={star} className="w-10 absolute top-120 right-10 opacity-50"/>
+                <img src={star} className="xl:flex mm:hidden w-10 absolute bottom-20 right-15 opacity-50"/>
 
-                <img src={phone} className="w-10 absolute top-10 right-10 opacity-50"/>
+                <img src={confetti} className="xl:flex mm:hidden w-10 absolute top-30 left-20 opacity-50"/>
 
-                <img src={confetti} className="w-10 absolute top-250 left-20 opacity-50"/>
+                {/* <img src={phone} className="xl:flex mm:hidden w-10 absolute bottom-10 right-10 opacity-50"/> */}
 
                 <div className="xl:w-[75%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 border-[#e5e7eb] rounded-[12px] mm:w-[90%] relative">
 
-                    <img src={telephone}  className="w-12 animate-ph absolute left-150 -translate-y-5"/>
+                    <img src={telephone}  className="w-12 animate-ph absolute xl:left-150 mm:left-50 -translate-y-5"/>
 
                     <div className="w-full mt-8">
                         <Contact_head />

@@ -71,15 +71,12 @@ const Banner = () => {
             
             <img src={pallete} className="p-2 absolute w-10 top-80 xl:right-10 mm:hidden xl:flex"/>
 
-
             <div className="w-full mm:flex mm:mt-23 xl:flex xl:mt-17" />
 
             <div className="xl:mt-40 xl:w-[33.7%] flex items-center xl:justify-end animate-explore xl:mb-5 ml:justify-center mm:w-[74%] mm:justify-center">
                 <p className="font-Poet text-[#737373] text-[13px] mm:text-[12px]">Scroll For More Content</p> 
                 <img src={arr_down} className="w-5 animate-bounce ml-2" ref={move_down_icon} />
             </div>
-
-
 
         </div>
 
