@@ -111,144 +111,101 @@ const Project_box = () => {
         <div className="2xl:w-[80%] xl:w-[80%] xl:flex xl:flex-row xl:justify-between ml:flex-col ml:w-full ml:items-center ml:justify-center ml:flex mm:w-full mm:flex mm:flex-col mm:justify-center mm:items-center">
             
             {/* Project 1 */}
-            <div className="xl:w-[28%] 2xl:w-[30%] shadow-md rounded-3xl bg-[#e0e4eb] mt-4 mb-4 ml:w-[85%] mm:w-[85%] 2xl:mt-10 relative hover:shadow-md hover:shadow-gray-500" onMouseEnter={handleClickToAnimateBox2} onMouseLeave={disableAnimateBox2}>
+            <div className="xl:w-[28%] shadow-md rounded-3xl bg-[#e0e4eb] my-4 mm:w-[85%] relative hover:shadow-md hover:shadow-gray-500 flex flex-col items-center" onMouseEnter={handleClickToAnimateBox2} onMouseLeave={disableAnimateBox2}>
                 
                 {dashboardIcon && (
-                    <div className="w-[7%] absolute right-3 top-3 animate-expense">
-                        <img src={dashboard_icon} />
-                    </div>
+                    <img src={dashboard_icon} className="w-6 absolute right-3 top-3 animate-expense" />
                 )}
+       
+                <p className="xl:text-5xl font-Poet text-[#0c1931] mm:text-3xl top-2 left-0 absolute -translate-x-5">01</p>
+                    
+                <img src={dashboard}  className="w-50 rounded-[5px] mt-10"/>
 
-                <div className="w-[11%] absolute top-3 2xl:-translate-x-6 mm:-translate-x-4">
-                    <p className="2xl:text-5xl xl:text-4xl font-Poet text-[#0c1931] mm:text-3xl">01</p>
-                </div>
+                <p className="pl-2 pt-2 pb-2 self-start font-Poppins font-bold text-[#0c1931] mt-10">Insight Board ✨</p>
 
-                <div className="w-full flex justify-center items-center 2xl:mt-20 xl:mt-15 mm:mt-18">
-                    <img src={dashboard}  className=" object-contain w-[52%] rounded-[5px]"/>
-                </div>
-
-                <div className="w-full mt-10">
-                    <p className="pl-2 pt-2 pb-2 font-Poppins font-bold text-[#0c1931]">Insight Board ✨</p>
-                </div>
-
-                <div className="w-full">
-                    <div className="w-full">
-                        <p className="font-Poppins pl-2 pr-4 pt-4 text-[#282c31]">Designed and built a modern financial dashboard to track and visualize key income , customer and products data.<br/></p>
-                        
-                        {moreBt2 && (
-                            <span className="text-[#343a40] hover:cursor-pointer font-Poppins pl-2" onClick={extendPara2}>More...</span>
-                        )}
-                        
-                        {projectPara2 && (
-                            <p className="font-Poppins pl-2 pr-4 mt-2 text-[#282c31]">
-                            Users can toggle between daily, monthly, and yearly views effortlessly.
-                            Visual insights are presented through dynamic charts 🎉</p>
-                        )}
-                    </div>
+                <div className="flex flex-col">
+                    <p className="font-Poppins px-2 text-[#282c31]">Designed and built a modern financial dashboard to track and visualize key income , customer and products data.<br/></p>
+                    
+                    {moreBt2 && (
+                        <span className="text-[#343a40] hover:cursor-pointer font-Poppins px-2" onClick={extendPara2}>More...</span>
+                    )}
+                    
+                    {projectPara2 && (
+                        <p className="font-Poppins px-2 mt-1 text-[#282c31]">
+                        Users can toggle between daily, monthly, and yearly views effortlessly.
+                        Visual insights are presented through dynamic charts 🎉</p>
+                    )}
                 </div>
 
                 <div className="w-full flex-col">
-                    <div className="w-full flex justify-evenly ml:mt-8 mm:mt-8">
+                    <div className="flex justify-evenly items-center ml:mt-8 mm:mt-8">
 
-                        <div className="w-[20%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                            <div className="w-[80%] flex justify-center items-center">
-                                <p className="font-Poppins xl:text-[13px] ml:text-[10px] mm:text-[10px] 2xl:text-[14px]">React</p>
-                            </div>
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs rounded-3xl px-2 py-2">
+                            <p className="font-Poppins xl:text-[13px] mm:text-[10px]">React</p>
 
-                            <div className="w-[20%] flex justify-center items-center">
-                                <img src={react} />
-                            </div>
+                            <img src={react} className="w-4 ml-2" />
                         </div>
 
-                        <div className="w-[30%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                            <div className="w-[80%] flex justify-center items-center">
-                                <p className="font-Poppins xl:text-[12px] ml:text-[10px] mm:text-[10px] 2xl:text-[14px]">TypeScript</p>
-                            </div>
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs rounded-4xl px-2 py-2">
+                            <p className="font-Poppins xl:text-[12px] mm:text-[10px]">TypeScript</p>
 
-                            <div className="w-[20%] flex justify-center items-center">
-                                <img src={typescript} className="p-1"/>
-                            </div>
+                            <img src={typescript} className="w-4 ml-2"/>
                         </div>
 
-                        <div className="w-[25%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                            <div className="w-[80%] flex justify-center items-center">
-                                <p className="font-Poppins xl:text-[13px] ml:text-[10px] mm:text-[10px] 2xl:text-[15px]">Express</p>
-                            </div>
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs rounded-4xl px-2 py-2">
+                            <p className="font-Poppins xl:text-[13px] mm:text-[10px]">Express</p>
 
-                            <div className="w-[20%] flex justify-center items-center">
-                                <img src={exp} />
-                            </div>
+                            <img src={exp} className="w-5 ml-1" />
                         </div>
 
                     </div>
 
-                    <div className="w-full">
-                        <div className="w-full flex justify-evenly">
-                            
-                            <div className="w-[25%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                                <div className="w-[80%] flex justify-center items-center">
-                                    <p className="font-Poppins xl:text-[12px] ml:text-[10px] mm:text-[10px] 2xl:text-[14px]">Node JS</p>
-                                </div>
 
-                                <div className="w-[20%] flex justify-center items-center">
-                                    <img src={node} />
-                                </div>
-                            </div> 
+                    <div className="w-full flex justify-evenly my-2">
+                        
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs rounded-4xl px-2 py-2">
+                            <p className="font-Poppins xl:text-[12px] mm:text-[10px]">Node JS</p>
 
-                            <div className="w-[25%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                                <div className="w-[80%] flex justify-center items-center">
-                                    <p className="font-Poppins xl:text-[12px] ml:text-[10px] mm:text-[10px] 2xl:text-[13px]">MongoDB</p>
-                                </div>
+                            <img src={node} className="w-5 ml-2" />
+                        </div> 
 
-                                <div className="w-[20%] flex justify-center items-center">
-                                    <img src={mongo} />
-                                </div>
-                            </div>
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs rounded-4xl px-2 py-2">
+                            <p className="font-Poppins xl:text-[12px] mm:text-[10px] ">MongoDB</p>
 
-                            <div className="w-[35%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                                <div className="w-[80%] flex justify-center items-center">
-                                    <p className="font-Poppins xl:text-[12px] ml:text-[10px] mm:text-[10px] 2xl:text-[14px]">Tailwind Css</p>
-                                </div>
-
-                                <div className="w-[20%] flex justify-center items-center">
-                                    <img src={tailwind} className="p-1"/>
-                                </div>
-                            </div>
-
+                            <img src={mongo} className="w-5 ml-1" />
                         </div>
+
+                        <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs p-1 rounded-4xl">
+                            <p className="font-Poppins xl:text-[12px] mm:text-[10px]">Tailwind Css</p>
+
+                            <img src={tailwind} className="w-5 ml-2"/>
+                        </div>
+
                     </div>
 
-                    <div className="w-full mt-1">
-                        <div className="w-full flex justify-evenly">
-                            <div className="w-[25%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 p-1 rounded-4xl">
-                                <div className="w-[75%] flex justify-center items-center">
-                                    <p className="font-Poppins xl:text-[12px] ml:text-[10px] mm:text-[10px] 2xl:text-[14px]">Redis</p>
-                                </div>
+                    <div className="w-full flex justify-center items-center">
+                        <div className="w-fit flex items-center bg-[#e9ecef] rounded-2xl px-2 py-2 shadow-2xs">
+                            <p className="font-Poppins xl:text-[12px] mm:text-[10px]">Redis</p>
 
-                                <div className="w-[23%] flex justify-center items-center mr-3">
-                                    <img src={redis} />
-                                </div>
-                            </div> 
+                            <img src={redis} className="w-4 ml-2" />
                         </div>
                     </div>
 
                 </div>
 
-                <div className="w-full flex justify-evenly xl:mt-13 ml:mt-5 mm:mt-5">
+                <div className="w-full flex justify-evenly xl:mt-13 mm:mt-5">
 
-                    <div className="2xl:w-[60%] xl:w-[70%] justify-around border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex ml:w-[70%] mm:w-[70%] ml:mb-2 ml:mt-2 mm:mt-2 mm:mb-2 hover:cursor-pointer p-2">
-                        <button className="w-[35%] flex justify-center items-center" onClick={Navigate_Dashboard_Demo}>
-                            <img src={demo} className="object-contain w-[26%]" />
-                            <p className="font-Poppins xl:text-[12px] ml:text-[11px] mm:text-[9px] pl-3 hover:to-default">Live</p>
+                    <div className="w-fit flex justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] px-3 py-2 rounded-2xl mb-3">
+                        <button className="flex justify-center items-center" onClick={Navigate_Dashboard_Demo}>
+                            <img src={demo} className="object-contain w-5" />
+                            <p className="font-Poppins xl:text-[14px] mm:text-[9px] hover:to-default mx-2">Live</p>
                         </button>
 
-                        <div className="w-[5%] flex justify-center items-center">
-                            <hr className="w-[20%] border-0 bg-[#0c1931] h-full rounded-full" />
-                        </div>
+                        <hr className="border-2 bg-[#0c1931] rounded-full w-[2px] h-4 mx-2" />
 
-                        <button className="w-[55%] flex justify-center items-center" onClick={Navigate_Dashboard_code}>
-                            <p className="font-Poppins xl:text-[12px] ml:text-[11px] mm:text-[9px] pr-2 hover:to-default">Source Code</p>
-                            <img src={github} className="object-contain w-[18%]" />
+                        <button className="flex justify-center items-center" onClick={Navigate_Dashboard_code}>
+                            <p className="font-Poppins xl:text-[14px] mm:text-[9px] hover:to-default mx-2">Source Code</p>
+                            <img src={github} className="w-5" />
                         </button>
                     </div>
 
@@ -270,7 +227,7 @@ const Project_box = () => {
 
 
             {/* Project 2 */}
-            <div className=" bg-[#e0e4eb] relative xl:w-[28%] 2xl:w-[30%] shadow-md rounded-3xl mt-4 mb-4 ml:w-[85%] mm:w-[85%] 2xl:mt-10 hover:shadow-md hover:shadow-gray-500" onMouseEnter={handleClickToAnimateBox1} onMouseLeave={disableAnimateBox1}>
+            <div className=" bg-[#e0e4eb] flex flex-col items-center relative xl:w-[28%] 2xl:w-[30%] shadow-md rounded-3xl mt-4 mb-4 ml:w-[85%] mm:w-[85%] 2xl:mt-10 hover:shadow-md hover:shadow-gray-500" onMouseEnter={handleClickToAnimateBox1} onMouseLeave={disableAnimateBox1}>
 
                 {expenseIcon && (
                     <div className="w-[7%] absolute right-3 top-3 animate-expense">
@@ -278,63 +235,44 @@ const Project_box = () => {
                     </div>
                 )}
 
-                <div className="w-[11%] absolute top-3 2xl:-translate-x-6 mm:-translate-x-4">
-                    <p className="xl:text-4xl 2xl:text-5xl font-Poet text-[#0c1931] mm:text-3xl">02</p>
-                </div>
+                <p className="xl:text-5xl self-start font-Poet -translate-x-5 text-[#0c1931] mm:text-3xl">02</p>
 
-                <div className="w-full mb-15 flex justify-center items-center mt-22">
-                    <img src={recipe}  className=" object-contain w-[90%] rounded-[5px]"/>
-                </div>
+                <img src={recipe}  className="w-80 rounded-[5px] mt-7"/>
 
-                <div className="w-full xl:mt-8">
-                    <p className="pl-2 font-Poppins font-bold text-[#0c1931]">Recipe Tales! ✨</p>
-                </div>
+                <p className="px-2 self-start font-Poppins font-bold text-[#0c1931] mt-8">Recipe Tales! ✨</p>
 
-                <div className="w-full mm:mt-2">
-                    <div className="w-full">
-                        <p className="font-Poppins pl-2  pr-4 pt-4 text-[#282c31]">A recipe website that allows users to browse and explore different dishes.<br/></p>
+                <div className="flex flex-col mt-4">
+                    <p className="font-Poppins px-2 text-[#282c31]">A recipe website that allows users to browse and explore different dishes.<br/></p>
 
-                        {moreBt1 && (
-                            <span onClick={extendPara1} className="hover:cursor-pointer font-Poppins pl-2 text-[#343a40]">More....</span>
-                        )} 
-                        
-                        {projectPara1 && (
-                            <p className="font-Poppins pl-2 pr-4 text-[#282c31] mt-2"> Each recipe includes basic details like ingredients and step-by-step instructions. The focus of the project is on an easy-to-use layout, smooth navigation, and a pleasant browsing experience.</p>
-                        )}
-                    </div>
+                    {moreBt1 && (
+                        <span onClick={extendPara1} className="hover:cursor-pointer font-Poppins px-2 text-[#343a40]">More ...</span>
+                    )} 
+                    
+                    {projectPara1 && (
+                        <p className="font-Poppins px-2 text-gray-700 mt-2"> Each recipe includes basic details like ingredients and step-by-step instructions. The focus of the project is on an easy-to-use layout, smooth navigation, and a pleasant browsing experience.</p>
+                    )}
                 </div>
 
 
-                <div className="w-full flex justify-center items-center xl:mt-15 mm:mt-10 ml:mt-12">
-                    <div className="w-[30%] bg-[#e9ecef] rounded-[10px] flex shadow-2xs ">
-                        <div className="w-[75%] flex justify-center items-center pt-2 pb-2">
-                            <p className="font-Poppins ml:text-[14px] mm:text-[14px] text-[#282c31] xl:text-[15px]">Next JS</p>
-                        </div>
-
-                        <div className="w-[20%] flex items-center justify-center">
-                            <img src={next} className="object-contain w-[80%]"/>
-                        </div>
-                    </div>
+                <div className="w-fit flex justify-center items-center bg-[#e9ecef] shadow-2xs xl:mt-15 mm:mt-10 ml:mt-12 rounded-full px-3 py-2">
+                    <p className="font-Poppins mm:text-[14px] text-[#282c31] xl:text-[15px]">Next JS</p>
+                    <img src={next} className="w-4 ml-2"/>
                 </div>
 
 
+                
+                <div className="w-fit justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex hover:cursor-pointer p-2 mt-8 mb-4">
+                    <button className="w-fit flex justify-center items-center" onClick={Navigate_Recipe_Demo}>
+                        <img src={demo} className="w-5" />
+                        <p className="font-Poppins xl:text-[12px] mm:text-[9px] mx-3 hover:to-default">Live</p>
+                    </button>
 
-                <div className="w-full flex justify-center xl:mt-10 ml:mt-5 mm:mt-5">
-                    <div className="2xl:w-[60%] xl:w-[75%] justify-around border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex ml:w-[70%] mm:w-[70%] ml:mb-2 ml:mt-2 mm:mt-2 mm:mb-2 hover:cursor-pointer p-2">
-                        <button className="w-[35%] flex justify-center items-center" onClick={Navigate_Recipe_Demo}>
-                            <img src={demo} className="object-contain w-[26%]" />
-                            <p className="font-Poppins xl:text-[12px] ml:text-[11px] mm:text-[9px] pl-3 hover:to-default">Live</p>
-                        </button>
+                    <hr className="w-1 border-0 bg-[#0c1931] h-4 rounded-full" />
 
-                        <div className="w-[5%] flex justify-center items-center">
-                            <hr className="w-[20%] border-0 bg-[#0c1931] h-full rounded-full" />
-                        </div>
-
-                        <button className="w-[55%] flex justify-center items-center" onClick={Navigate_Recipe_Tales_Code}>
-                            <p className="font-Poppins xl:text-[12px] ml:text-[11px] mm:text-[9px] pr-2 hover:to-default">Source Code</p>
-                            <img src={github} className="object-contain w-[18%]" />
-                        </button>
-                    </div>
+                    <button className="w-fit flex justify-center items-center" onClick={Navigate_Recipe_Tales_Code}>
+                        <p className="font-Poppins xl:text-[12px] mm:text-[9px] hover:to-default mx-3">Source Code</p>
+                        <img src={github} className="w-5" />
+                    </button>
                 </div>
 
 
@@ -356,7 +294,7 @@ const Project_box = () => {
 
 
             {/* Project 3 */}
-            <div className="xl:w-[28%] 2xl:w[30%] bg-[#e0e4eb] shadow-md rounded-3xl mt-4 mb-4 ml:w-[85%] mm:w-[85%] 2xl:mt-10 relative hover:shadow-md hover:shadow-gray-500" onMouseEnter={handleClickToAnimateBox3} onMouseLeave={disableAnimateBox3}>
+            <div className="xl:w-[28%] flex flex-col items-center bg-[#e0e4eb] shadow-md rounded-3xl mm:w-[85%] relative hover:shadow-md hover:shadow-gray-500" onMouseEnter={handleClickToAnimateBox3} onMouseLeave={disableAnimateBox3}>
 
                 {spaceGameIcon && (
                     <div className="w-[7%] absolute right-3 top-3 animate-expense">
@@ -364,87 +302,51 @@ const Project_box = () => {
                     </div>
                 )}
 
-                <div className="w-[11%] absolute top-2 2xl:-translate-x-6 mm:-translate-x-4">
-                    <p className="2xl:text-5xl xl:text-4xl font-Poet text-[#0c1931] mm:text-3xl">03</p>
+                <p className="xl:text-5xl self-start font-Poet items-start text-[#0c1931] mm:text-3xl absolute top-1 -translate-x-4">03</p>
+
+                <img src={game} className="w-70 rounded-[5px] mt-18"/>
+
+                <p className="font-Poppins font-bold text-[#0c1931] mt-12 self-start pl-2"> Space Shooter ✨</p>
+
+                <div className="w-fit">
+                    <p className="font-Poppins px-2 mt-3 text-[#282c31]">A fast-paced 2D space shooter game with simple controls and dynamic enemy waves.<br/></p>
+                    
+                    {moreBt3 && (
+                    <span className="text-[#343a40] hover:cursor-pointer font-Poppins pl-2" onClick={extendPara3}>More...</span>
+                    )}
+                    
+                    {projectPara3 && (
+                    <p className="font-Poppins px-2 text-[#282c31] mt-2">
+                    Players navigate a spaceship, and shoot down enemies to earn points.
+                    The game features power-ups, and a lives system to maintain balanced difficulty.
+                    Smooth animations, sound effects, and UI elements enhance the gameplay experience..🎉</p>
+                    )}
                 </div>
+
+                <div className="w-full flex justify-evenly items-center mt-4">
+                    <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs my-2 rounded-4xl px-2 py-2">
+                        <p className="font-Poppins xl:text-[14px] mm:text-[11px] ">C#</p>
+                        <img src={CSharp} className="w-5 ml-2"/>
+                    </div>
+
+                    <div className="w-fit flex items-center bg-[#e9ecef] shadow-2xs my-2 rounded-4xl px-2 py-2">
+                        <p className="font-Poppins xl:text-[14px] mm:text-[12px]">Unity Engine</p>
+                        <img src={Unity} className="w-6 ml-2"/>
+                    </div>
+                </div>
+
                 
-                <div className="w-full flex justify-center items-center mt-20">
-                    <img src={game} className="object-contain w-[80%] rounded-[5px]"/>
-                </div>
+                <button className="w-fit border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex items-center hover:cursor-pointer py-2 mt-10" onClick={Navigate_Space_project}>
+                    <img src={github} className="w-5 mx-3" />
 
-                <div className="w-full mt-12">
-                    <p className="pl-2 py-2 font-Poppins font-bold text-[#0c1931]"> Space Shooter ✨</p>
-                </div>
+                    <p className="font-Poppins xl:text-[14px] mm:text-[11px]">See Code</p>
 
-                <div className="w-full">
-                    <div className="w-full">
-                        <p className="font-Poppins pl-2 pr-4 pt-4 text-[#282c31]">A fast-paced 2D space shooter game with simple controls and dynamic enemy waves.<br/></p>
-                        
-                        {moreBt3 && (
-                        <span className="text-[#343a40] hover:cursor-pointer font-Poppins pl-2" onClick={extendPara3}>More...</span>
-                        )}
-                        
-                        {projectPara3 && (
-                        <p className="font-Poppins pl-2 pr-4 text-[#282c31] mt-2">
-                        Players navigate a spaceship, and shoot down enemies to earn points.
-                        The game features power-ups, and a lives system to maintain balanced difficulty.
-                        Smooth animations, sound effects, and UI elements enhance the gameplay experience..🎉</p>
-                        )}
-                    </div>
-                </div>
-
-                <div className="w-full flex-col">
-                    <div className="w-full flex justify-evenly xl:mt-9 2xl:mt-7 mm:mt-10">
-
-                        <div className="2xl:w-[22%] xl:w-[25%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 xl:p-2 2xl:p-0 rounded-4xl mm:w-[20%]">
-                            <div className="w-[60%] flex justify-center items-center">
-                                <p className="font-Poppins xl:text-[14px] ml:text-[11px] mm:text-[11px] 2xl:text-[16px]">C#</p>
-                            </div>
-
-                            <div className="w-[40%] flex justify-center items-center">
-                                <img src={CSharp} className="2xl:p-1.5 xl:p-1 ml:p-1 mm:p-1"/>
-                            </div>
-                        </div>
-
-                        <div className="xl:w-[45%] 2xl:w-[45%] flex bg-[#e9ecef] shadow-2xs mt-2 mb-2 xl:p-1 2xl:p-2 rounded-4xl mm:w-[45%]">
-                            <div className="w-[75%] flex justify-center items-center">
-                                <p className="font-Poppins xl:text-[14px] ml:text-[12px] mm:text-[12px] 2xl:text-[15px]">Unity Engine</p>
-                            </div>
-
-                            <div className="w-[25%] flex justify-center items-center">
-                                <img src={Unity} className="p-1 2xl:p-0"/>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div className="w-full flex justify-center ml:mt-5 mm:mt-5 xl:mt-8 2xl:mt-2" >
-                    <button className="2xl:w-[45%] xl:w-[55%] border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex ml:w-[50%] mm:w-[50%] ml:mt-2 ml:mb-2 mm:mt-2 mm:mb-2 2xl:mt-10 hover:cursor-pointer" onClick={Navigate_Space_project}>
-                        <div className="w-[20%]">
-                            <img src={github} className="p-2" />
-                        </div>
-
-                        <div className="w-[60%] flex justify-center items-center">
-                            <p className="font-Poppins xl:text-[14px] ml:text-[12px] mm:text-[11px]">See Code</p>
-                        </div>
-
-                        <div className="w-[20%]">
-                            <img src={eyes} />
-                        </div>
-                    </button>
-                </div>
+                    <img src={eyes} className="w-5 mx-3" />
+                </button>
 
                 <div className="w-full flex justify-center items-center my-2">
-                    <div className="2xl:w-[40%] xl:w-[36%] mm:w-[60%] flex mm:ml-20 ml:ml-28 xl:ml-1 2xl:ml-10">
-                        <div className="ml:w-[2.5%] mm:w-[2.5%] 2xl:w-[3%] xl:w-[5%] flex justify-center items-center animate-pulse">
-                            <div className="w-full h-[5px] bg-red-600 rounded-full" />
-                        </div>
-
-                        <div className="w-[90%] flex items-center pl-2">
-                            <p className="text-[12px] font-Poppins">Not Executable</p>
-                        </div>
-                    </div>
+                    <div className="w-1.5 h-[5px] bg-red-600 rounded-full animate-pulse" />
+                    <p className="text-[12px] font-Poppins mx-2">Not Executable</p>
                 </div>
 
             </div>
