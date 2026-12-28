@@ -126,9 +126,9 @@ const MainPage = () => {
             <div className="w-full relative bg-white flex flex-col" ref={aboutRef}>
                 <img src={ballons} className="xl:flex mm:hidden absolute 2xl:left-20 xl:left-10 left-20 top-40 opacity-50 w-10"/>
 
-                <img src={smile} className="xl:flex mm:hidden absolute xl:right-10 right-20 2xl:right-20 xl:top-140 :top-80 opacity-50 w-10"/>
+                <img src={smile} className="xl:flex mm:hidden absolute xl:right-10 right-20 2xl:right-20 xl:top-140 top-80 opacity-50 w-10"/>
 
-                <img src={smile} className="xl:flex mm:hidden w-10 absolute xl:left-10 2xl:left-20 left-20 bottom-100 opacity-50"/>
+                <img src={phone} className="xl:flex mm:hidden w-8 absolute bottom-90 left-20 opacity-50"/>
 
                 <img src={ballons} className="xl:flex mm:hidden w-10 absolute xl:right-15 bottom-40 opacity-50"/>
 
@@ -172,8 +172,6 @@ const MainPage = () => {
                 <img src={star} className="xl:flex mm:hidden w-10 absolute bottom-20 right-15 opacity-50"/>
 
                 <img src={confetti} className="xl:flex mm:hidden w-10 absolute top-30 left-20 opacity-50"/>
-
-                {/* <img src={phone} className="xl:flex mm:hidden w-10 absolute bottom-10 right-10 opacity-50"/> */}
 
                 <div className="xl:w-[75%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 border-[#e5e7eb] rounded-[12px] mm:w-[90%] relative">
 
