@@ -20,7 +20,7 @@ import redis from "/Images/redis.png";
 const Skill_showcase = () => {
     
     return (
-        <div className="xl:w-[70%] mm:w-[90%] flex flex-col items-center mb-20 bg-[#e0e4eb] shadow-2xl rounded-4xl">
+        <div className="xl:w-[70%] mm:w-[90%] flex flex-col items-center mb-20 xl:mt-10 mm:mt-20 bg-[#e0e4eb] shadow-2xl rounded-4xl">
             
             <h2 className="xl:text-3xl font-bold font-Poppins text-[#0c1931] mm:text-[16px] mt-6">Let's Create Something Amazing! 🎨✨</h2>
 
@@ -130,7 +130,7 @@ const Skill_showcase = () => {
                     </div>
                 </div>
 
-                <div className="w-full xl:hidden ml:flex items-center justify-evenly my-2">
+                <div className="w-full xl:hidden mm:flex items-center justify-evenly my-2">
                     <div className="w-fit bg-[#e9ecef] flex rounded-[10px] px-2 py-2">
                         <p className="font-Poppins text-[14px] text-[#282c31]">NodeJS</p>
 

@@ -173,9 +173,9 @@ const MainPage = () => {
 
                 <img src={confetti} className="xl:flex mm:hidden w-10 absolute top-30 left-20 opacity-50"/>
 
-                <div className="xl:w-[75%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 border-[#e5e7eb] rounded-[12px] mm:w-[90%] relative">
+                <div className="xl:w-[75%] flex flex-col bg-[#e0e4eb] mb-20 mt-50 border-2 items-center border-[#e5e7eb] rounded-[12px] mm:w-[90%] relative">
 
-                    <img src={telephone}  className="w-12 animate-ph absolute xl:left-150 mm:left-50 -translate-y-5"/>
+                    <img src={telephone}  className="w-12 animate-ph absolute -translate-y-5"/>
 
                     <div className="w-full mt-8">
                         <Contact_head />
@@ -195,41 +195,39 @@ const MainPage = () => {
             </div>
 
 
-            <div className="w-full flex justify-center items-center bg-[#1a212d] ">
-                <div className="xl:w-[90%] ml:w-[95%] xl:flex xl:flex-row xl:justify-evenly xl:items-center mt-10 mb-10 ml:flex ml:flex-col ml:justify-center ml:items-center mm:w-[90%] mm:justify-center mm:items-center">
-                    <div className="xl:w-[30%] ml:w-[90%] mm:w-full">
-                        <Footer_para SwitchToHome={ScrollToHome} />
-                    </div>
+            <div className="w-full flex xl:flex-row mm:flex-col justify-evenly items-center bg-[#1a212d] py-10 xl:px-10 mm:px-5">
+                <div className="xl:w-[30%] ml:w-[90%] mm:w-full">
+                    <Footer_para SwitchToHome={ScrollToHome} />
+                </div>
 
-                    <div className="xl:flex xl:items-center ml:hidden mm:hidden">
-                        <div className="w-[2px] h-25 bg-[#d9d9d9]" />
-                    </div>
+                <div className="xl:flex xl:items-center ml:hidden mm:hidden">
+                    <div className="w-[2px] h-25 bg-[#d9d9d9]" />
+                </div>
 
-                    <div className="xl:w-[30%] ml:w-[90%] ml:mt-10 xl:mt-0 mm:mt-10 mm:w-full">
-                        <Quick_links SwitchToAbout={ScrollToAbout}  SwitchToContact={ScrollToContact} SwitchToProject={ScrollToProject}/>
-                    </div>
-                    
-                    <div className="xl:flex xl:items-center ml:hidden">
-                        <div className="xl:w-[2px] xl:h-25 bg-[#d9d9d9]" />
-                    </div>
+                <div className="xl:w-[30%] ml:w-[90%] ml:mt-10 xl:mt-0 mm:mt-10 mm:w-full">
+                    <Quick_links SwitchToAbout={ScrollToAbout}  SwitchToContact={ScrollToContact} SwitchToProject={ScrollToProject}/>
+                </div>
+                
+                <div className="xl:flex xl:items-center ml:hidden">
+                    <div className="xl:w-[2px] xl:h-25 bg-[#d9d9d9]" />
+                </div>
 
-                    <div className="xl:hidden ml:w-[90%] ml:mt-12 xl:mt-0 mm:mt-10 mm:w-full">
-                        <Cheat_sheet />
-                    </div>
+                <div className="xl:hidden ml:w-[90%] ml:mt-12 xl:mt-0 mm:mt-10 mm:w-full">
+                    <Cheat_sheet />
+                </div>
 
-                    <div className="xl:hidden xl:items-center ml:hidden">
-                        <div className="xl:w-[2px] xl:h-25 bg-[#d9d9d9]" />
-                    </div>
-                    
-                    <div className="xl:w-[25%] ml:w-[90%] xl:mt-0 mm:mt-12 mm:w-full">
-                        <Social_links />
-                    </div>
+                <div className="xl:hidden xl:items-center ml:hidden">
+                    <div className="xl:w-[2px] xl:h-25 bg-[#d9d9d9]" />
+                </div>
+                
+                <div className="xl:w-[25%] ml:w-[90%] xl:mt-0 mm:mt-12 mm:w-full">
+                    <Social_links />
                 </div>
             </div>
 
             <div className="w-[5%] xl:flex mm:hidden flex-col fixed bottom-5 right-5 z-50">
-                <div className="w-[50%] bg-white shadow-2xl shadow-purple-400 rounded-lg" ref={cheatsheetbt}>
-                    <img src={sheet} alt="Cheat Sheet" className="p-2 w-12 h-12 object-contain" onClick={handleClickToCheatSheet} />
+                <div className="w-fit bg-white flex items-center shadow-2xl shadow-purple-400 rounded-lg" ref={cheatsheetbt}>
+                    <img src={sheet} alt="Cheat Sheet" className="p-2 w-12" onClick={handleClickToCheatSheet} />
                 </div>
 
                 {cheatSheet && (

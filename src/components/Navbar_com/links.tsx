@@ -130,7 +130,7 @@ const Links_text:React.FC<Switch> = ( {SwitchToAbout , SwitchToContact , SwitchT
             )}
 
             {optionDiv && (
-            <div className="w-full absolute flex-col top-9 z-50 button-gradient rounded-b-[10px]">
+            <div className="w-full absolute flex-col top-8 z-50 button-gradient rounded-b-[10px]">
                 <div className="w-full p-1 flex justify-center">
                     <p className="font-Poppins text-[12px] text-[#50504e] p-1" onClick={()=>{  closeIcon() , SwitchToAbout() }}>About</p>
                 </div>

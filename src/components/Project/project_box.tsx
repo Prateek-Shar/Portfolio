@@ -195,7 +195,7 @@ const Project_box = () => {
 
                 <div className="w-full flex justify-evenly xl:mt-13 mm:mt-5">
 
-                    <div className="w-fit flex justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] px-3 py-2 rounded-2xl mb-3">
+                    <div className="w-fit flex justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] px-3 py-2 rounded-2xl xl:mt-0 mm:mt-10 mb-3">
                         <button className="flex justify-center items-center" onClick={Navigate_Dashboard_Demo}>
                             <img src={demo} className="object-contain w-5" />
                             <p className="font-Poppins xl:text-[14px] mm:text-[9px] hover:to-default mx-2">Live</p>
@@ -261,7 +261,7 @@ const Project_box = () => {
 
 
                 
-                <div className="w-fit justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex hover:cursor-pointer p-2 mt-8 mb-4">
+                <div className="w-fit justify-evenly items-center border-2 border-[#e5e7eb] bg-[#e9ecef] shadow-2xl rounded-[10px] flex hover:cursor-pointer p-2 xl:mt-8 mm:mt-12 mb-4">
                     <button className="w-fit flex justify-center items-center" onClick={Navigate_Recipe_Demo}>
                         <img src={demo} className="w-5" />
                         <p className="font-Poppins xl:text-[12px] mm:text-[9px] mx-3 hover:to-default">Live</p>
