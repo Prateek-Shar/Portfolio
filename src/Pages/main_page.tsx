@@ -109,11 +109,11 @@ const MainPage = () => {
                     <Intro_text />
                 </div>
 
-                <div className="ml:w-[30%] mm:w-[30%] xl:w-[35%] mm:flex xl:flex 2xl:flex 2xl:jutify-center flex items-center justify-evenly">
+                <div className=" mm:w-[30%] xl:w-[35%] 2xl:jutify-center flex items-center justify-evenly">
                     <Links_text  SwitchToAbout={ScrollToAbout}  SwitchToContact={ScrollToContact} SwitchToProject={ScrollToProject} />
                 </div>
 
-                <div className="ml:w-[25%] mm:w-[27%] flex items-center justify-center xl:w-[10%] 2xl:w-[12%]">
+                <div className="mm:w-[26%] flex items-center justify-center xl:w-[10%] 2xl:w-[12%]">
                     <Resume_Button />
                 </div>
             </div> 
@@ -181,12 +181,12 @@ const MainPage = () => {
                         <Contact_head />
                     </div>
 
-                    <div className="flex">
-                        <div className="xl:w-1/2 mt-12 xl:flex mm:hidden ml:hidden">
+                    <div className="flex items-center mt-12">
+                        <div className="xl:w-1/2 xl:flex mm:hidden">
                             <Left_side_contact />
                         </div>
 
-                        <div className="xl:w-1/2 mt-12 mm:w-full">
+                        <div className="xl:w-1/2 flex mm:w-full justify-center items-center">
                             <Right_side_contact />
                         </div>      
                     </div>
