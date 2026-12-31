@@ -2,15 +2,31 @@ import star from "/Images/star.png"
 import wave from "/Images/wave.png"
 import pallete from "/Images/pallete.png"
 import startup from "/Images/startup.png"
-import { useRef } from "react"
+import { useEffect, useRef } from "react"
 import herbal from "/Images/tea-banner.png"
 import arr_down from "/Images/arr_down.png";
+import gsap from "gsap"
 
 
 const Banner = () => {
 
-
     const move_down_icon = useRef<HTMLImageElement>(null);
+
+    const ScrollContent = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        gsap.fromTo(ScrollContent.current , {
+            y : 1
+        } , {
+            y : 5,
+            duration : 2,
+            repeat : -1,
+            yoyo : true,
+            easeReverse : true
+        })
+    })
+
+
 
 
     return (
@@ -72,7 +88,7 @@ const Banner = () => {
 
             <div className="w-full mm:flex mm:mt-23 xl:flex xl:mt-17" />
 
-            <div className="xl:mt-40 xl:w-[33.7%] flex items-center xl:justify-end animate-explore xl:mb-5 ml:justify-center mm:w-[76%] mm:justify-center">
+            <div className="xl:mt-40 xl:w-[33.7%] flex items-center xl:justify-end xl:mb-5 ml:justify-center mm:w-[76%] mm:justify-center" ref={ScrollContent}>
                 <p className="font-Poet text-[#737373] text-[13px] mm:text-[12px]">Scroll For More Content</p> 
                 <img src={arr_down} className="w-5 animate-bounce ml-2" ref={move_down_icon} />
             </div>
